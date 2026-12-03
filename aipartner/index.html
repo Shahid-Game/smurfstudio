@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Partner — Dream Partner &amp; AI Couple Photos | Smurf Studio</title>
+  <meta
+    name="description"
+    content="Design your dream AI partner and create realistic couple photos together. Download AI Partner by Smurf Studio on Google Play."
+  />
+  <style>
+    :root {
+      --bg: #0B0910;
+      --surface: #15111C;
+      --surface-raised: #1E1828;
+      --border: #2B2338;
+      --border-strong: #3B3150;
+      --text: #F7F2FB;
+      --text-secondary: #B5AAC4;
+      --text-tertiary: #7E7392;
+      --accent: #FF5C8A;
+      --violet: #9B5CFF;
+      --grad: linear-gradient(135deg, #FF5C8A 0%, #C04BFF 52%, #7B5CFF 100%);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background:
+        radial-gradient(640px 380px at 50% -60px, rgba(255, 92, 138, 0.22), transparent 70%),
+        radial-gradient(520px 340px at 85% 15%, rgba(123, 92, 255, 0.16), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    a { color: inherit; }
+
+    header {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--grad);
+      display: grid;
+      place-items: center;
+      font-size: 17px;
+      box-shadow: 0 6px 20px rgba(255, 92, 138, 0.35);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    nav a { text-decoration: none; }
+    nav a:hover { color: var(--text); }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 72px 0 56px;
+    }
+
+    .heart-orb {
+      width: 88px;
+      height: 88px;
+      margin: 0 auto 24px;
+      border-radius: 999px;
+      background: var(--grad);
+      display: grid;
+      place-items: center;
+      font-size: 40px;
+      box-shadow: 0 0 0 14px rgba(255, 92, 138, 0.12), 0 18px 48px rgba(192, 75, 255, 0.38);
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(255, 92, 138, 0.14);
+      border: 1px solid rgba(255, 92, 138, 0.25);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(34px, 6vw, 54px);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+
+    .grad-text {
+      background: linear-gradient(90deg, #FF5C8A, #C04BFF, #7B5CFF);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 560px;
+      margin: 0 auto 30px;
+      font-size: 17px;
+      color: var(--text-secondary);
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: 14px;
+      background: var(--grad);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      box-shadow: 0 10px 28px rgba(255, 92, 138, 0.32);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn-primary:hover { transform: translateY(-1px); opacity: 0.95; }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 22px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 15px;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+
+    .btn-secondary:hover { background: var(--surface-raised); }
+
+    section { padding: 36px 0; }
+
+    .section-title {
+      text-align: center;
+      font-size: 26px;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .section-sub {
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 15px;
+      margin-bottom: 28px;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+    }
+
+    .step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(255, 92, 138, 0.16);
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 14px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .card p {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+    }
+
+    .feature-icon {
+      font-size: 24px;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .privacy-banner {
+      background: linear-gradient(135deg, rgba(255, 92, 138, 0.12), rgba(123, 92, 255, 0.12));
+      border: 1px solid var(--border-strong);
+      border-radius: 22px;
+      padding: 28px 24px;
+      text-align: center;
+      margin: 24px 0 48px;
+    }
+
+    .privacy-banner h2 {
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .privacy-banner p {
+      max-width: 560px;
+      margin: 0 auto 18px;
+      color: var(--text-secondary);
+      font-size: 15px;
+    }
+
+    .links-inline {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      font-size: 14px;
+    }
+
+    .links-inline a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .links-inline a:hover { text-decoration: underline; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 20px 44px;
+      text-align: center;
+      color: var(--text-tertiary);
+      font-size: 13.5px;
+    }
+
+    footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+    }
+
+    footer a:hover { color: var(--text); text-decoration: underline; }
+
+    @media (max-width: 560px) {
+      .hero { padding: 48px 0 36px; }
+      nav { gap: 12px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="https://smurfstudio.com/aipartner/">
+      <span class="brand-icon" aria-hidden="true">&#10084;</span>
+      <span>AI Partner</span>
+    </a>
+    <nav>
+      <a href="#how-it-works">How it works</a>
+      <a href="https://smurfstudio.com/aipartner/privacy">Privacy</a>
+      <a href="https://smurfstudio.com/aipartner/delete-account">Delete Account</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="heart-orb" aria-hidden="true">&#10084;</div>
+      <span class="pill">By Smurf Studio</span>
+      <h1>Meet Your <span class="grad-text">AI Partner</span></h1>
+      <p>
+        Design your dream partner and create realistic, studio-quality couple photos together in seconds — right from your phone.
+      </p>
+      <div class="cta-row">
+        <a
+          class="btn-primary"
+          href="https://play.google.com/store/apps/details?id=com.smurfstudio.aipartner"
+          target="_blank"
+          rel="noopener"
+        >
+          Get it on Google Play
+        </a>
+        <a class="btn-secondary" href="mailto:smurfstudio99@gmail.com?subject=AI%20Partner%20Support">
+          Contact Support
+        </a>
+      </div>
+    </section>
+
+    <section id="how-it-works">
+      <h2 class="section-title">How It Works</h2>
+      <p class="section-sub">From custom portrait to realistic couple photos in three simple steps.</p>
+      <div class="steps">
+        <article class="card">
+          <div class="step-num">1</div>
+          <h3>Design Your Partner</h3>
+          <p>Choose look, hairstyle, skin tone, outfit vibe, and personality traits to generate a realistic portrait of your dream partner.</p>
+        </article>
+        <article class="card">
+          <div class="step-num">2</div>
+          <h3>Add Your Selfie</h3>
+          <p>Snap a quick selfie or pick a photo from your gallery using the secure system photo picker.</p>
+        </article>
+        <article class="card">
+          <div class="step-num">3</div>
+          <h3>Create Couple Photos</h3>
+          <p>Pick from curated romantic, travel, and cinematic scenes — then save to your gallery or share anywhere.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Built for Realistic Results</h2>
+      <p class="section-sub">Everything you need for natural-looking portraits and effortless privacy.</p>
+      <div class="features">
+        <article class="card">
+          <span class="feature-icon" aria-hidden="true">&#10024;</span>
+          <h3>Curated Styles</h3>
+          <p>Golden-hour dates, city nights, beach sunsets, cozy cafes, and editorial portraits.</p>
+        </article>
+        <article class="card">
+          <span class="feature-icon" aria-hidden="true">&#128248;</span>
+          <h3>High-Quality Saves</h3>
+          <p>Download crisp couple photos directly to your device gallery or share with one tap.</p>
+        </article>
+        <article class="card">
+          <span class="feature-icon" aria-hidden="true">&#128274;</span>
+          <h3>Private by Default</h3>
+          <p>Your partner profile and photos are stored privately to your Google account — never posted publicly.</p>
+        </article>
+        <article class="card">
+          <span class="feature-icon" aria-hidden="true">&#128465;</span>
+          <h3>Full Data Control</h3>
+          <p>Delete your account and all saved photos instantly inside Settings or via our web deletion page.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="privacy-banner">
+      <h2>Need Help or Want to Manage Your Data?</h2>
+      <p>
+        AI Partner is developed and supported by <strong>Smurf Studio</strong>. Reach out anytime for support, billing questions, or privacy requests.
+      </p>
+      <div class="links-inline">
+        <a href="https://smurfstudio.com/aipartner/privacy">Privacy Policy</a>
+        <a href="https://smurfstudio.com/aipartner/delete-account">Delete Account</a>
+        <a href="mailto:smurfstudio99@gmail.com">smurfstudio99@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      &copy; Smurf Studio &middot;
+      <a href="https://smurfstudio.com/">smurfstudio.com</a> &middot;
+      <a href="https://smurfstudio.com/aipartner/privacy">Privacy Policy</a> &middot;
+      <a href="https://smurfstudio.com/aipartner/delete-account">Delete Account</a>
+    </p>
+  </footer>
+</body>
+</html>
