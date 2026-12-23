@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Terms of Service — Smurf Studio Apps &amp; Games</title>
+  <meta
+    name="description"
+    content="Terms of Service covering all mobile applications and games published by Smurf Studio on Google Play."
+  />
+  <link rel="canonical" href="https://smurfstudio.com/terms/" />
+  <style>
+    :root {
+      --bg: #fefcf5;
+      --surface: #ffffff;
+      --surface-soft: #eef3fa;
+      --border: #d9e4f0;
+      --brand-dark: #1e4a6e;
+      --brand: #2b6cb0;
+      --text: #1a2c3e;
+      --text-secondary: #3b5166;
+      --text-muted: #5a7288;
+      --badge-bg: #eef2ff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--brand);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand) 100%);
+      color: #ffffff;
+      padding: 2.75rem 1.5rem 2.5rem;
+      text-align: center;
+      border-bottom-left-radius: 2rem;
+      border-bottom-right-radius: 2rem;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .hero-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 0.35rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 2.75rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.6rem;
+      line-height: 1.15;
+    }
+
+    .hero-meta {
+      font-size: 0.98rem;
+      opacity: 0.94;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .hero-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem 1.25rem;
+      margin-top: 1.25rem;
+      font-size: 0.9rem;
+    }
+
+    .hero-nav a {
+      color: #ffffff;
+      opacity: 0.92;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+      padding-bottom: 1px;
+    }
+
+    .hero-nav a:hover {
+      opacity: 1;
+      text-decoration: none;
+      border-bottom-color: #ffffff;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+
+    .toc-card,
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1.25rem;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 6px 18px rgba(30, 74, 110, 0.05);
+    }
+
+    .toc-card {
+      background: var(--surface-soft);
+    }
+
+    .toc-card h2 {
+      font-size: 1rem;
+      color: var(--brand-dark);
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .toc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.35rem 1.25rem;
+      list-style: none;
+      padding-left: 0;
+      font-size: 0.93rem;
+    }
+
+    .section-card h2 {
+      font-size: 1.3rem;
+      color: var(--brand-dark);
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.01em;
+    }
+
+    .section-card h3 {
+      font-size: 1.02rem;
+      color: var(--text);
+      margin: 1rem 0 0.45rem;
+    }
+
+    .section-card p {
+      color: var(--text-secondary);
+      margin-bottom: 0.8rem;
+    }
+
+    .section-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-card ul {
+      padding-left: 1.35rem;
+      margin: 0.4rem 0 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .section-card li {
+      margin-bottom: 0.45rem;
+    }
+
+    .section-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-card strong {
+      color: var(--text);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 0.75rem 0 0.9rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 540px;
+    }
+
+    th,
+    td {
+      text-align: left;
+      padding: 0.65rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-soft);
+      color: var(--brand-dark);
+      font-weight: 700;
+    }
+
+    td {
+      color: var(--text-secondary);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.84rem;
+      background: var(--badge-bg);
+      color: var(--brand-dark);
+      padding: 0.12rem 0.4rem;
+      border-radius: 6px;
+      word-break: break-word;
+    }
+
+    .note {
+      background: var(--surface-soft);
+      border-left: 4px solid var(--brand);
+      border-radius: 0.5rem;
+      padding: 0.85rem 1rem;
+      margin: 0.75rem 0;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.18rem 0.55rem;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--brand-dark);
+    }
+
+    .contact-box {
+      background: var(--surface-soft);
+      border-radius: 0.9rem;
+      padding: 1rem 1.2rem;
+      margin-top: 0.75rem;
+      color: var(--text-secondary);
+    }
+
+    footer {
+      background: #e2e8f0;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.88rem;
+      color: #3e5a6f;
+    }
+
+    footer p + p {
+      margin-top: 0.35rem;
+    }
+
+    footer a {
+      color: #1f6392;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 2.1rem 1rem 1.9rem;
+        border-bottom-left-radius: 1.4rem;
+        border-bottom-right-radius: 1.4rem;
+      }
+
+      .toc-card,
+      .section-card {
+        padding: 1.2rem 1.15rem;
+      }
+    }
+
+    @media print {
+      .hero {
+        background: none;
+        color: #000000;
+        box-shadow: none;
+        border-radius: 0;
+        border-bottom: 2px solid #000000;
+        padding: 1rem 0;
+      }
+
+      .hero-nav,
+      .toc-card {
+        display: none;
+      }
+
+      .section-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">Smurf Studio &bull; Legal</div>
+      <h1>Terms of Service</h1>
+      <p class="hero-meta">
+        Effective Date: December 23, 2026 &middot; Applies to all mobile applications and games published by <strong>Smurf Studio</strong> on Google Play.
+      </p>
+      <nav class="hero-nav" aria-label="Site navigation">
+        <a href="https://smurfstudio.com/">Home</a>
+        <a href="https://smurfstudio.com/privacy-policy/">Privacy Policy</a>
+        <a href="https://smurfstudio.com/aipartner/">AI Partner</a>
+        <a href="https://smurfstudio.com/aicreator/">AI Creator</a>
+        <a href="mailto:smurfstudio99@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="toc-card" aria-label="Table of contents">
+      <h2>Quick Navigation</h2>
+      <ul class="toc-grid">
+        <li><a href="#acceptance">1. Acceptance of Terms</a></li>
+        <li><a href="#covered-apps">2. Covered Apps &amp; Games</a></li>
+        <li><a href="#eligibility">3. Eligibility &amp; Accounts</a></li>
+        <li><a href="#license">4. License &amp; Acceptable Use</a></li>
+        <li><a href="#purchases">5. Purchases, Subscriptions &amp; Virtual Items</a></li>
+        <li><a href="#ai-content">6. AI Features &amp; User Content</a></li>
+        <li><a href="#ads-third-party">7. Ads &amp; Third-Party Services</a></li>
+        <li><a href="#ip">8. Intellectual Property</a></li>
+        <li><a href="#privacy">9. Privacy &amp; Data Deletion</a></li>
+        <li><a href="#termination">10. Termination</a></li>
+        <li><a href="#disclaimers">11. Disclaimers &amp; Liability</a></li>
+        <li><a href="#indemnity">12. Indemnification</a></li>
+        <li><a href="#changes">13. Changes to These Terms</a></li>
+        <li><a href="#governing-law">14. Governing Law</a></li>
+        <li><a href="#contact">15. Contact Information</a></li>
+      </ul>
+    </nav>
+
+    <section class="section-card" id="acceptance">
+      <h2>1. Acceptance of Terms</h2>
+      <p>
+        These Terms of Service (&ldquo;Terms&rdquo;) form a legally binding agreement between you (&ldquo;you&rdquo; or &ldquo;User&rdquo;) and <strong>Smurf Studio</strong> (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;), publisher on Google Play (Developer Account ID: <code>8471234980238983152</code>).
+      </p>
+      <p>
+        By downloading, installing, accessing, or using any mobile application, game, website, or related service published by Smurf Studio (collectively, the &ldquo;Services&rdquo;), you agree to be bound by these Terms and our applicable Privacy Policies. If you do not agree to these Terms, do not download or use our Services.
+      </p>
+    </section>
+
+    <section class="section-card" id="covered-apps">
+      <h2>2. Covered Apps &amp; Games</h2>
+      <p>
+        These Terms apply to <strong>all current and future</strong> mobile applications and games published by Smurf Studio, including the following titles:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Type</th>
+              <th>Google Play Package ID</th>
+              <th>Related Links</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>AI Partner</strong></td>
+              <td><span class="tag">App</span></td>
+              <td><code>com.smurfstudio.aipartner</code></td>
+              <td>
+                <a href="https://smurfstudio.com/aipartner/">Page</a> &middot;
+                <a href="https://smurfstudio.com/aipartner/privacy">Privacy</a> &middot;
+                <a href="https://smurfstudio.com/aipartner/delete-account">Delete Account</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>AI Creator: Video Script Coach</strong></td>
+              <td><span class="tag">App</span></td>
+              <td><code>com.smurfstudio.creatorai</code></td>
+              <td>
+                <a href="https://smurfstudio.com/aicreator/">Page</a> &middot;
+                <a href="https://smurfstudio.com/aicreator/privacy">Privacy</a> &middot;
+                <a href="https://smurfstudio.com/aicreator/delete-account">Delete Account</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Pick Scratch Win</strong></td>
+              <td><span class="tag">Game</span></td>
+              <td><code>com.SmurfStudio.PickScratchWin</code></td>
+              <td>
+                <a href="https://play.google.com/store/apps/details?id=com.SmurfStudio.PickScratchWin" target="_blank" rel="noopener noreferrer">Google Play</a> &middot;
+                <a href="https://smurfstudio.com/privacy-policy/">Privacy</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Fruit Mob: Match Puzzle</strong> (Fruit Block)</td>
+              <td><span class="tag">Game</span></td>
+              <td><code>com.SmurfStudio.FruitMobBlockMatch</code></td>
+              <td>
+                <a href="https://play.google.com/store/apps/details?id=com.SmurfStudio.FruitMobBlockMatch" target="_blank" rel="noopener noreferrer">Google Play</a> &middot;
+                <a href="https://smurfstudio.com/privacy-policy/">Privacy</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Bakery Rush Master 3D</strong> (3D Food Puzzle)</td>
+              <td><span class="tag">Game</span></td>
+              <td><code>com.SmurfStudio.bakeryRushMaster</code></td>
+              <td>
+                <a href="https://play.google.com/store/apps/details?id=com.SmurfStudio.bakeryRushMaster" target="_blank" rel="noopener noreferrer">Google Play</a> &middot;
+                <a href="https://smurfstudio.com/privacy-policy/">Privacy</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Plane Boarding : Color Match</strong></td>
+              <td><span class="tag">Game</span></td>
+              <td><code>com.SmurfStudio.PlaneBoarding</code></td>
+              <td>
+                <a href="https://play.google.com/store/apps/details?id=com.SmurfStudio.PlaneBoarding" target="_blank" rel="noopener noreferrer">Google Play</a> &middot;
+                <a href="https://smurfstudio.com/privacy-policy/">Privacy</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Car Merge 2048: Idle Race Game</strong></td>
+              <td><span class="tag">Game</span></td>
+              <td><code>com.smurfstudio.carmerge_2048</code></td>
+              <td>
+                <a href="https://play.google.com/store/apps/details?id=com.smurfstudio.carmerge_2048" target="_blank" rel="noopener noreferrer">Google Play</a> &middot;
+                <a href="https://smurfstudio.com/privacy-policy/">Privacy</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Monster Cat: Idle Kitchen 3D</strong></td>
+              <td><span class="tag">Game</span></td>
+              <td><code>com.SmurfStudio.MonsterCatIdleKitchen3D</code></td>
+              <td>
+                <a href="https://play.google.com/store/apps/details?id=com.SmurfStudio.MonsterCatIdleKitchen3D" target="_blank" rel="noopener noreferrer">Google Play</a> &middot;
+                <a href="https://smurfstudio.com/privacy-policy/">Privacy</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Cargo Sort: Color Match Game</strong></td>
+              <td><span class="tag">Game</span></td>
+              <td><code>com.SmurfStudio.CargoSort</code></td>
+              <td>
+                <a href="https://play.google.com/store/apps/details?id=com.SmurfStudio.CargoSort" target="_blank" rel="noopener noreferrer">Google Play</a> &middot;
+                <a href="https://smurfstudio.com/privacy-policy/">Privacy</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        If a specific app or game provides supplemental terms inside the app or on its dedicated webpage, those supplemental terms apply together with these Terms. In case of any conflict, the app-specific terms control for that app.
+      </p>
+    </section>
+
+    <section class="section-card" id="eligibility">
+      <h2>3. Eligibility &amp; User Accounts</h2>
+      <ul>
+        <li><strong>Age Requirement:</strong> You must be at least <strong>13 years old</strong> (or the minimum age of digital consent required in your country) to use our Services. If you are under 18 (or the age of majority in your jurisdiction), you may use the Services only with the consent and supervision of a parent or legal guardian.</li>
+        <li><strong>Account Creation:</strong> Some apps (such as <em>AI Partner</em> and <em>AI Creator: Video Script Coach</em>) offer or require signing in using Google Sign-In or email/password. You agree to provide accurate information and keep your login credentials secure.</li>
+        <li><strong>Account Responsibility:</strong> You are responsible for all activity occurring under your account. Notify us promptly at <a href="mailto:smurfstudio99@gmail.com">smurfstudio99@gmail.com</a> if you suspect unauthorized access.</li>
+        <li><strong>Google Play Store Requirement:</strong> Your use of our Android apps is also subject to the Google Play Terms of Service.</li>
+      </ul>
+    </section>
+
+    <section class="section-card" id="license">
+      <h2>4. License &amp; Acceptable Use</h2>
+      <p>
+        Subject to your compliance with these Terms, Smurf Studio grants you a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to download, install, and use our Services on compatible mobile devices solely for your personal, non-commercial use.
+      </p>
+      <p>You agree <strong>not</strong> to:</p>
+      <ul>
+        <li>Copy, modify, adapt, translate, reverse engineer, decompile, disassemble, or attempt to derive the source code of any app or game (except where expressly permitted by applicable law).</li>
+        <li>Use cheats, exploits, automation software, bots, mods, emulators intended to gain unfair advantages, or any unauthorized third-party tools that interfere with normal gameplay or app operation.</li>
+        <li>Bypass, disable, tamper with, or manipulate advertisements, in-app billing verification, subscriptions, credit balances, rate limits, or security features.</li>
+        <li>Use the Services for any unlawful, fraudulent, abusive, defamatory, infringing, or harmful purpose.</li>
+        <li>Interfere with or overload our servers, APIs, cloud storage, or third-party infrastructure.</li>
+        <li>Resell, rent, lease, redistribute, or commercially exploit our apps, games, virtual items, or access credentials without our written permission.</li>
+      </ul>
+    </section>
+
+    <section class="section-card" id="purchases">
+      <h2>5. In-App Purchases, Subscriptions &amp; Virtual Items</h2>
+      <h3>Billing &amp; Processing</h3>
+      <p>
+        Certain Services offer optional paid features, such as ad-removal purchases, credit packs, virtual bundles, or auto-renewing Pro subscriptions. All payments on Android are processed securely by <strong>Google Play Billing</strong> (and verified via subscription management partners such as <strong>RevenueCat</strong> where applicable). Smurf Studio does not collect or store your payment card details.
+      </p>
+      <h3>Auto-Renewing Subscriptions</h3>
+      <ul>
+        <li>Subscriptions automatically renew at the end of each billing period unless canceled at least 24 hours before the renewal date.</li>
+        <li>You can manage or cancel your subscription at any time through <strong>Google Play Store &rarr; Payments &amp; subscriptions &rarr; Subscriptions</strong>. Uninstalling an app does not automatically cancel an active subscription.</li>
+        <li>Any unused portion of a free trial (if offered) may be forfeited when you purchase a subscription.</li>
+      </ul>
+      <h3>Refunds</h3>
+      <p>
+        Except where required by applicable consumer protection law, in-app purchases and subscription payments are non-refundable once delivered. Refund requests for Google Play purchases are handled according to <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener noreferrer">Google Play&rsquo;s refund policies</a>.
+      </p>
+      <h3>Virtual Items, Credits &amp; Entertainment-Only Rewards</h3>
+      <div class="note">
+        <strong>No Real-World Cash Value:</strong> Any virtual coins, gems, tickets, scratch rewards, scores, XP, streaks, boosters, or AI generation credits in our apps and games (including <em>Pick Scratch Win</em>) are <strong>for entertainment and in-app use only</strong>. They do not constitute real money, gambling proceeds, or property, cannot be exchanged or redeemed for cash or real-world prizes, and have no monetary value outside the Services.
+      </div>
+      <p>
+        We may update, rebalance, adjust pricing for, or discontinue virtual items, credits, or features at any time, and we are not liable for any modification or loss of virtual items if an account is terminated or a Service is discontinued, except as required by law.
+      </p>
+    </section>
+
+    <section class="section-card" id="ai-content">
+      <h2>6. AI-Powered Features &amp; User Content</h2>
+      <p>
+        This section applies to our AI-enabled applications, including <strong>AI Partner</strong> and <strong>AI Creator: Video Script Coach</strong>, as well as any future Smurf Studio apps with user uploads or AI generation.
+      </p>
+      <ul>
+        <li><strong>Your Inputs:</strong> You retain ownership of the photos, selfies, videos, text prompts, and other materials you upload (&ldquo;User Content&rdquo;). By submitting User Content, you represent that you own it or have full legal rights and consent from anyone depicted in it to upload and process it.</li>
+        <li><strong>Processing License:</strong> You grant Smurf Studio a limited, worldwide, royalty-free license to host, transmit, and process your User Content solely as needed to operate, secure, and deliver the features you request (including processing through third-party providers such as <strong>Supabase</strong> and <strong>Google AI / Gemini</strong>).</li>
+        <li><strong>Video Auto-Deletion (AI Creator):</strong> Short videos uploaded for AI Video Critic analysis require explicit consent, are stored in private non-public storage, are deleted automatically after analysis, and are <strong>not used for AI model training</strong>.</li>
+        <li><strong>AI Outputs &amp; Accuracy:</strong> AI-generated portraits, couple photos, hooks, scripts, captions, scores, and coaching feedback (&ldquo;AI Outputs&rdquo;) are generated automatically using machine learning. Outputs may occasionally be inaccurate, incomplete, repetitive, or unexpected. We do not guarantee specific creative outcomes, accuracy, viral reach, follower growth, or monetization results.</li>
+        <li><strong>Prohibited Content:</strong> You must <strong>never</strong> upload, generate, or share content that involves:
+          <ul>
+            <li>Child sexual abuse material (CSAM), exploitation, or any sexualized depiction of minors;</li>
+            <li>Non-consensual intimate imagery, deepfake impersonation, harassment, defamation, or invasion of privacy;</li>
+            <li>Illegal activity, violence, self-harm encouragement, hate speech, fraud, or intellectual property infringement.</li>
+          </ul>
+        </li>
+        <li><strong>Moderation &amp; Enforcement:</strong> We reserve the right to block, remove, or refuse to generate prohibited content, respond to user reports, and suspend or permanently terminate accounts that violate these safety rules.</li>
+      </ul>
+    </section>
+
+    <section class="section-card" id="ads-third-party">
+      <h2>7. Advertising &amp; Third-Party Services</h2>
+      <p>
+        Many of our Services are free to download and supported by third-party advertising and analytics. Our apps and games may integrate third-party SDKs and services that operate under their own terms and privacy policies, including:
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google AdMob</a> (personalized or non-personalized advertising, based on consent and device settings)</li>
+        <li><a href="https://firebase.google.com/terms" target="_blank" rel="noopener noreferrer">Google Firebase</a> (Analytics, Crashlytics, and Cloud Messaging push notifications)</li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Services, Google Play Billing &amp; Google Sign-In</a></li>
+        <li><a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Google AI (Gemini)</a> (AI content generation and video review processing)</li>
+        <li><a href="https://supabase.com/terms" target="_blank" rel="noopener noreferrer">Supabase</a> (authentication, database, and private cloud storage)</li>
+        <li><a href="https://www.revenuecat.com/terms/" target="_blank" rel="noopener noreferrer">RevenueCat</a> (in-app purchase and subscription management)</li>
+        <li><a href="https://posthog.com/terms" target="_blank" rel="noopener noreferrer">PostHog</a> (product analytics in applicable apps)</li>
+      </ul>
+      <p>
+        Smurf Studio is not responsible for the content, availability, accuracy, or practices of third-party websites, advertisements, or services linked from or integrated into our Services.
+      </p>
+    </section>
+
+    <section class="section-card" id="ip">
+      <h2>8. Intellectual Property</h2>
+      <p>
+        All rights, title, and interest in and to the Services &mdash; including software code, game mechanics, graphics, 3D models, animations, sound effects, music, text, user interfaces, trademarks, logos, and the <strong>Smurf Studio</strong> brand &mdash; are owned by Smurf Studio or its licensors and are protected by copyright, trademark, and other intellectual property laws.
+      </p>
+      <p>
+        If you voluntarily send us suggestions, bug reports, or feedback, you grant us the right to use and incorporate them to improve our Services without obligation or compensation to you.
+      </p>
+    </section>
+
+    <section class="section-card" id="privacy">
+      <h2>9. Privacy &amp; Data Deletion</h2>
+      <p>
+        Your use of our Services is also governed by our Privacy Policies, which explain what data we collect, how we use it, and how you can exercise your privacy rights:
+      </p>
+      <ul>
+        <li><strong>Smurf Studio Games (General Privacy Policy):</strong> <a href="https://smurfstudio.com/privacy-policy/">smurfstudio.com/privacy-policy/</a></li>
+        <li><strong>AI Partner Privacy Policy:</strong> <a href="https://smurfstudio.com/aipartner/privacy">smurfstudio.com/aipartner/privacy</a> &middot; <strong>Account Deletion:</strong> <a href="https://smurfstudio.com/aipartner/delete-account">smurfstudio.com/aipartner/delete-account</a></li>
+        <li><strong>AI Creator Privacy Policy:</strong> <a href="https://smurfstudio.com/aicreator/privacy">smurfstudio.com/aicreator/privacy</a> &middot; <strong>Account Deletion:</strong> <a href="https://smurfstudio.com/aicreator/delete-account">smurfstudio.com/aicreator/delete-account</a></li>
+      </ul>
+    </section>
+
+    <section class="section-card" id="termination">
+      <h2>10. Termination</h2>
+      <p>
+        You may stop using our Services at any time by uninstalling the app or game from your device and, for account-based apps, deleting your account through the in-app settings or our web Account Deletion pages listed above.
+      </p>
+      <p>
+        We reserve the right to suspend, restrict, or terminate your access to any Service at any time, with or without prior notice, if we reasonably believe you have violated these Terms, abused our systems or AI safety rules, or if we modify, suspend, or discontinue a Service. Sections that by their nature should survive termination (including Intellectual Property, Disclaimers, Limitation of Liability, Indemnification, and Governing Law) will remain in effect.
+      </p>
+    </section>
+
+    <section class="section-card" id="disclaimers">
+      <h2>11. Disclaimers &amp; Limitation of Liability</h2>
+      <p>
+        To the maximum extent permitted by applicable law, the Services are provided <strong>&ldquo;AS IS&rdquo;</strong> and <strong>&ldquo;AS AVAILABLE,&rdquo;</strong> without warranties of any kind, whether express, implied, or statutory, including implied warranties of merchantability, fitness for a particular purpose, title, and non-infringement.
+      </p>
+      <p>
+        We do not warrant that the Services will always be uninterrupted, error-free, secure, free of bugs or harmful components, or compatible with every device or operating system version. Some games may reset or lose local progress if uninstalled or if device storage is cleared.
+      </p>
+      <p>
+        To the maximum extent permitted by applicable law, Smurf Studio shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of profits, data, goodwill, or virtual items arising out of or relating to your use of or inability to use the Services. Our total aggregate liability for any claim arising out of or relating to these Terms or the Services shall not exceed the total amount you actually paid directly to Smurf Studio (through Google Play) for the specific Service giving rise to the claim during the <strong>12 months</strong> immediately preceding the event, or USD $10 if you have not made any paid purchase.
+      </p>
+      <p>
+        Nothing in these Terms excludes or limits any liability or consumer protection rights that cannot be excluded or limited under the mandatory laws of your country of residence.
+      </p>
+    </section>
+
+    <section class="section-card" id="indemnity">
+      <h2>12. Indemnification</h2>
+      <p>
+        To the extent permitted by applicable law, you agree to indemnify and hold harmless Smurf Studio and its developer(s) from and against any third-party claims, damages, losses, liabilities, and reasonable expenses arising from your violation of these Terms, your misuse of the Services, or your infringement of any third-party rights through User Content you submit.
+      </p>
+    </section>
+
+    <section class="section-card" id="changes">
+      <h2>13. Changes to These Terms</h2>
+      <p>
+        We may update these Terms from time to time to reflect new apps or games, feature updates, legal requirements, or changes in third-party services. When we do, we will update the <strong>Effective Date</strong> at the top of this page. Continued use of our Services after updated Terms are posted constitutes your acceptance of the revised Terms.
+      </p>
+    </section>
+
+    <section class="section-card" id="governing-law">
+      <h2>14. Governing Law &amp; Dispute Resolution</h2>
+      <p>
+        These Terms are governed by and construed in accordance with the laws of <strong>Pakistan</strong>, without regard to conflict-of-law principles, except where mandatory consumer protection laws in your country of residence require otherwise. Before initiating any formal legal dispute, please contact us at <a href="mailto:smurfstudio99@gmail.com">smurfstudio99@gmail.com</a> so we can try to resolve the issue amicably and promptly.
+      </p>
+    </section>
+
+    <section class="section-card" id="contact">
+      <h2>15. Contact Information</h2>
+      <p>
+        If you have questions, concerns, feedback, or legal inquiries regarding these Terms of Service or any Smurf Studio app or game, please contact us:
+      </p>
+      <div class="contact-box">
+        <p><strong>Publisher:</strong> Smurf Studio</p>
+        <p><strong>Email:</strong> <a href="mailto:smurfstudio99@gmail.com">smurfstudio99@gmail.com</a></p>
+        <p><strong>Website:</strong> <a href="https://smurfstudio.com/">https://smurfstudio.com/</a></p>
+        <p><strong>Google Play Developer ID:</strong> <code>8471234980238983152</code></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Smurf Studio. All rights reserved.</p>
+    <p>
+      <a href="https://smurfstudio.com/">Home</a> &middot;
+      <a href="https://smurfstudio.com/privacy-policy/">Privacy Policy</a> &middot;
+      <a href="https://smurfstudio.com/terms/">Terms of Service</a> &middot;
+      <a href="mailto:smurfstudio99@gmail.com">Contact</a>
+    </p>
+  </footer>
+</body>
+</html>
